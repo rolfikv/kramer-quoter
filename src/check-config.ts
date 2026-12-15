@@ -1,3 +1,3 @@
-import { anthropicApiData } from './config.js';
+import { anthropicApiData } from './config.ts';
 
 console.log(anthropicApiData.model);

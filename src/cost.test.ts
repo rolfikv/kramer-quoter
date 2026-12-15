@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { computeCostUSD } from './cost.js';
+import { computeCostUSD } from './cost.ts';
 
 test('This should return zero', () => {
   assert.equal(
