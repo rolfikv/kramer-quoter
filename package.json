@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "typecheck": "tsc",
-    "test": "tsx --test"
+    "test": "tsx --test",
+    "hello": "tsx --env-file .env src/hello.ts"
   },
   "keywords": [],
   "author": "",

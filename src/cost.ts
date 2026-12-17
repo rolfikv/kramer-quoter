@@ -1,9 +1,9 @@
-interface Usage {
+export interface Usage {
   inputTokens: number;
   outputTokens: number;
 }
 
-interface Pricing {
+export interface Pricing {
   inputPerMillion: number;
   outputPerMillion: number;
 }
